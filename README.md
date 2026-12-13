@@ -1,6 +1,3 @@
-# Fraud-Review-Desk
-Fraud Review Desk is a privacy-preserving credit card fraud detection application that combines Differential Privacy (DP-SGD) and Federated Learning to detect fraudulent transactions while protecting sensitive financial data. It provides transaction predictions, model performance comparisons, and research visualizations through an interactive Streamlit dashboard.
-
 # 🛡️ Fraud Review Desk
 ### Privacy-Preserving Fraud Detection Using Differential Privacy and Federated Learning
 
