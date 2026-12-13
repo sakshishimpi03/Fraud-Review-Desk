@@ -1,0 +1,3 @@
+Model,TP,FN,FP,TN
+No privacy,72,23,8,56643
+Private (DP noise 1.0),68,27,11,56640
