@@ -189,6 +189,36 @@ The application is hosted using Streamlit Community Cloud.
 - Explore stronger privacy guarantees and privacy accounting.
 - Develop a more scalable fraud detection platform.
 
+## 📄 Research Paper
+
+### Privacy–Utility Trade-off in Centralized and Federated Fraud Detection
+
+This research investigates the trade-off between fraud detection performance and data privacy using Differential Privacy and Federated Learning.
+
+**Research Contributions:**
+- Compared centralized and privacy-preserving fraud detection models.
+- Applied DP-SGD using gradient clipping and Gaussian noise.
+- Evaluated the individual impact of Poisson sampling, gradient clipping and noise on model performance.
+- Studied Federated Learning using three simulated financial institutions.
+- Analyzed privacy budgets using Rényi Differential Privacy (RDP) and Privacy Random Variable (PRV) accounting.
+
+**Key Research Findings:**
+- The tuned non-private model achieved a test AUPRC of 0.774.
+- DP-SGD with noise 1.0 (ε ≈ 1.10) achieved an AUPRC of 0.666.
+- Gradient clipping contributed approximately 38% of the total performance gap, while noise contributed approximately 59%.
+- Federated training experienced a higher performance cost from DP noise than centralized training.
+- Results were evaluated across five independent experimental splits.
+
+**Research Type:** Quantitative Experimental Research
+
+**Research Domain:** Machine Learning | Data Privacy | Financial Fraud Detection | Federated Learning
+
+### 📥 Research Document
+
+[View Research Paper](RESEARCH PAPER-SAKSHI SHIMPI)
+
+*The research document covers the literature review, research gaps, proposed methodology, pilot study results, experimental evaluation, limitations and future scope.*
+
 ## 👩‍💻 Author
 
 **Sakshi Shimpi**
