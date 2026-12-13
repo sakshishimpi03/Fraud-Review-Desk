@@ -215,7 +215,7 @@ This research investigates the trade-off between fraud detection performance and
 
 ### 📥 Research Document
 
-[View Research Paper](RESEARCH PAPER-SAKSHI SHIMPI.pdf)
+[View Research Paper](<RESEARCH PAPER-SAKSHI SHIMPI.pdf>)
 
 *The research document covers the literature review, research gaps, proposed methodology, pilot study results, experimental evaluation, limitations and future scope.*
 
